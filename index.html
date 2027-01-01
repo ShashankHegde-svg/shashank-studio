@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbfaf7">
+<title>Shashank Hegde · Full-Stack Developer &amp; AI Enthusiast</title>
+<meta name="description" content="Shashank Hegde is a full-stack developer and AI enthusiast in Mangaluru. Read his story, explore seven projects and discover his skills.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/portrait.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="studio.css">
+<script src="portfolio.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="studio.js" defer></script>
+<link rel="stylesheet" href="entry.css">
+<script src="sculpture.js" defer></script>
+<script src="entry.js" defer></script>
+</head>
+<body data-mode="editorial">
+<svg id="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+ <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+ <symbol id="type" viewBox="0 0 24 24"><path d="M2.5 19 9 4.5 15 19M5 14h7.5M21 19v-5.5c0-3.5-3.2-3.6-5.5-2.6M21 14c-8 .1-5.3 8.5 0 3.4"/></symbol>
+ <symbol id="night" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 7.8 7.8 0 0 1-10-10zM18 3v5M15.5 5.5h5" /></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" d="M8.5 5.5v13m7-13v13"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 5 12 7-12 7z"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+ <symbol id="hand" viewBox="0 0 24 24"><path d="M9 13V4a1.7 1.7 0 0 1 3.4 0v7-3a1.6 1.6 0 0 1 3.2 0v3-1.6a1.5 1.5 0 0 1 3 0V12v-.6a1.4 1.4 0 0 1 2.8 0V16a6 6 0 0 1-6 6H13a6 6 0 0 1-4.6-2.3L3 13.4c-1.2-1.8.9-3.4 2.5-2.1L9 14z"/></symbol>
+</svg>
+<header class="mast">
+ <div class="mast-inner frame">
+  <button class="brand" data-top aria-label="Return to top">
+   <span class="brand-picture avatar"><img src="assets/professional.png" alt=""></span>
+   <span class="brand-name">Shashank Hegde</span><span class="monogram">SH<span>.</span></span>
+  </button>
+  <nav class="switch" aria-label="Portfolio sections">
+   <button data-theme="editorial" title="Profile and education" aria-pressed="true"><svg><use href="#type"/></svg>Editorial</button>
+   <button data-theme="midnight" title="Projects" aria-pressed="false"><svg><use href="#night"/></svg>Midnight</button>
+   <button data-theme="desk" title="Skills" aria-pressed="false"><svg><use href="#box"/></svg>Desk</button>
+  </nav>
+  <nav class="tools" aria-label="Profile and motion">
+   <button class="text-button" data-info="about">About</button>
+   <button class="pill contact" data-info="contact"><svg><use href="#mail"/></svg>Let’s talk</button>
+   <button class="motion icon" id="motion" title="Pause motion" aria-label="Pause motion"><svg><use href="#pause"/></svg></button>
+  </nav>
+ </div>
+</header>
+<main>
+ <section class="desk-view frame" data-display="desk" hidden aria-label="Interactive skills desk">
+  <div class="greeting">
+   <h1>Hi, I’m <span class="kinetic">Shashank.</span></h1>
+   <p>Think. Design. Develop. Explore the tools I use along the way.</p>
+  </div>
+  <div class="studio">
+   <div class="scene" id="scene">
+    <div class="machine">
+     <img class="machine-art" src="assets/computer.webp" alt="A retro computer, keyboard and plant" fetchpriority="high" draggable="false">
+     <button class="monitor" title="Change the display" aria-label="Cycle through skills"><canvas id="crt" width="500" height="320"></canvas></button>
+    </div>
+    <button class="item kit" data-open="relief" aria-label="Explore full-stack development">
+     <span class="ground"></span><span class="object"><span class="piece bag-art"></span></span>
+     <span class="tag">Full stack<span class="line"></span></span>
+    </button>
+    <button class="item mic" data-open="task" aria-label="Explore AI and voice">
+     <span class="ground"></span><span class="object"><span class="piece mic-art"></span></span>
+     <span class="tag">AI &amp; voice<span class="line"></span></span>
+    </button>
+    <button class="item auto" data-open="fleet" aria-label="Explore IoT and devices">
+     <span class="ground"></span><span class="object"><span class="piece car-art"></span></span>
+     <span class="tag">IoT<span class="line"></span></span>
+    </button>
+   </div>
+  </div>
+  <div class="desk-actions">
+   <div class="gesture"><svg class="mouse"><use href="#mouse"/></svg><span class="mouse">Hover over an object to explore a skill</span><svg class="touch"><use href="#hand"/></svg><span class="touch">Drag across the desk or tap a skill</span></div>
+   <button class="small-action" data-scroll>All skills</button>
+  </div>
+ </section>
+ <section class="editorial frame" data-display="editorial" aria-label="Shashank’s introduction">
+  <div class="editor-intro">
+   <h1><span class="kinetic">Shashank</span><br><span class="kinetic">Hegde<span class="dot">.</span></span></h1>
+   <p>Full-Stack Developer &amp; AI Enthusiast.<br><span class="subline">Turning ideas into intuitive digital experiences.</span></p>
+   <div class="buttons"><button class="pill" data-go="midnight">View projects</button><a class="text-button resume" href="https://drive.google.com/uc?export=download&amp;id=1nLM5CNgenAs_JFd1eLX_KVNa0yNa9Ezn" target="_blank" rel="noopener">Download resume</a></div>
+  </div>
+  <button class="portrait" id="portrait" aria-label="Reveal portrait in colour" aria-pressed="false">
+   <span class="sun"></span>
+   <span class="cutout">
+    <img class="mono" src="assets/portrait.webp" alt="Shashank Hegde" draggable="false">
+    <img class="colour" src="assets/portrait.webp" alt="" draggable="false">
+   </span>
+   <span class="doodle">hey!<svg viewBox="0 0 94 96"><path d="M77 4C92 46 32 42 41 20C52 0 77 65 8 82M23 66 7 83l22 3"/></svg></span>
+  </button>
+ </section>
+ <section class="life frame" data-display="editorial" aria-label="Personal profile">
+  <div class="story" id="biography">
+    <div class="lead"><h2>About me<span>.</span></h2><span class="where">Mangaluru, Karnataka, India</span></div>
+    <div class="essay">
+      <p>I chose computer science because I wanted to see an idea in my head turn into something someone could use. Today, I’m in my final year at Canara Engineering College.</p>
+      <p>I think like an engineer and a designer. When I build a voice assistant, I care as much about the moment you can change your mind as I do about the code that understands you.</p>
+      <p>I’d love to work with a team building thoughtful products, then build a few of my own. Away from my laptop, I’m usually taking photos or finding the right song for a moment.</p>
+      <button data-info="about" class="text-button">Read my story</button>
+    </div>
+  </div>
+  <div class="story thought-strip">
+    <div class="lead"><h2>My thoughts<span>.</span></h2><span class="where">Still learning. Still building. Still becoming.</span></div>
+    <div class="essay">
+      <div class="quote-carousel" aria-live="polite"></div>
+      <div class="quote-steps" aria-label="Read a thought"></div>
+    </div>
+  </div>
+  <div class="story">
+    <div class="lead"><h2>Education<span>.</span></h2></div>
+    <div class="essay schools">
+     <details open><summary><strong>Canara Engineering College</strong><span>2023 – 2027</span></summary>
+      <p>B.E. in Computer Science and Engineering · Mangaluru<br>Visvesvaraya Technological University · Final year<br>Expected graduation in 2027 · 8.5/10 CGPA</p></details>
+     <details><summary><strong>SDM PU College</strong><span>2021 – 2023</span></summary>
+      <p>Science, PCMC · Honnavara · 91.66%<br>Physics, Chemistry, Mathematics and Computer Science.</p></details>
+     <details><summary><strong>Shree Bharathi English Medium School</strong><span>91%</span></summary>
+      <p>Secondary school · Kavalakki, Honnavara, Uttara Kannada.</p></details>
+     <button class="text-button" data-group="All">Explore my 22 certificates</button>
+    </div>
+  </div>
+  <div class="story">
+    <div class="lead"><h2>Hackathons<span>.</span></h2><span class="where">Experience outside the classroom</span></div>
+    <div class="essay events">
+      <article><h3>Srinathon 2.0 <span>Top 3</span></h3><p>In Mangaluru, we built a digital queue so patients could see their place in line and hospital staff could manage the waiting room.</p><button class="text-button" data-cert="7">Participation certificate</button></article>
+      <article><h3>Sapthagiri <span>Top 5</span></h3><p>At the Bengaluru AI Hackathon, I worked on TaskButler, a voice assistant that connects email, calendar and music.</p><button class="text-button" data-cert="8">Participation certificate</button></article>
+    </div>
+  </div>
+  <div class="story outside">
+   <div class="lead"><h2>Off screen<span>.</span></h2><span class="where">A little filmy, always curious.</span></div>
+   <div class="essay">
+    <div class="filmstrip">
+     <figure class="photo-frame"><img alt="Shashank holding his Nikon camera" loading="lazy" src="assets/camera.webp"><figcaption><a class="gallery-link" href="https://drive.google.com/drive/folders/1_2iAzDUOxS6tqyXFTyzM93wXu-3M8a3k" target="_blank" rel="noopener noreferrer" aria-label="Photography, view my gallery on Google Drive (opens in a new tab)">Photography <span aria-hidden="true">↗</span></a></figcaption></figure>
+     <figure><img alt="Shashank at a hilltop lookout" loading="lazy" src="assets/travel.webp"><figcaption>Travelling</figcaption></figure>
+     <figure><img alt="Shashank by the lake" loading="lazy" src="assets/lake.webp"><figcaption>By the lake</figcaption></figure>
+    </div>
+    <p>I love travelling with my camera, playing cricket, listening to songs and meeting new people.</p>
+   </div>
+  </div>
+  <div class="jumper"><button class="pill" data-go="midnight">View projects</button><button class="text-button" data-go="desk">Explore my skills</button><button class="text-button" data-info="contact">Send a message</button></div>
+ </section>
+ <section data-display="desk" class="frame skills-zone" hidden>
+  <div class="skill-heading"><h2>My toolkit</h2><button data-group="All" class="small-action">Certificates</button></div>
+  <div class="skills-index" id="toolkit"></div>
+  <div class="jumper"><button class="pill" data-go="midnight">View projects</button><button class="text-button" data-info="contact">Get in touch</button></div>
+ </section>
+ <div data-display="midnight" hidden class="project-zone frame" id="work">
+  <aside class="bio" data-display="midnight" hidden>
+   <span class="avatar"><img src="assets/professional.png" alt="Shashank Hegde"></span>
+   <h1><span class="kinetic">Shashank</span> <span class="kinetic">Hegde</span></h1>
+   <h2>Full-stack developer</h2>
+   <p>AI enthusiast exploring voice interfaces and connected devices.</p>
+   <div class="mid-nav"><button data-scroll>Projects</button><button data-info="experience">Hackathons</button><button data-info="about">About</button></div>
+   <div class="social"></div>
+  </aside>
+  <section class="archive" aria-label="Project explorer">
+   <div class="section-heading">
+    <h2 id="heading">Projects</h2>
+    <div class="switch-view" role="group" aria-label="Project layout">
+     <button class="icon" data-layout="grid" title="Grid view" aria-label="Grid view"><svg><use href="#grid"/></svg></button>
+     <button class="icon" data-layout="list" title="List view" aria-label="List view"><svg><use href="#list"/></svg></button>
+    </div>
+   </div>
+   <div class="hero-demo" data-display="midnight" hidden>
+    <div class="wave-panel" id="wave-zone">
+     <canvas id="wave" aria-label="Interactive particle wave. Move a pointer across it to shape the wave."></canvas>
+     <button class="demo-button" data-open="task"><span><svg><use href="#play"/></svg></span>Try demo</button>
+    </div>
+    <button class="demo-copy" data-open="task"><span class="demo-title">TaskButler<svg><use href="#plus"/></svg></span>
+     <span class="demo-desc">An AI voice assistant for email and scheduling.</span>
+     <span class="stack">LangGraph &nbsp; / &nbsp; LiveKit &nbsp; / &nbsp; MongoDB</span>
+    </button>
+   </div>
+   <div id="collection"></div><div class="jumper"><button class="text-button" data-go="desk">Explore my skills</button><button class="text-button" data-info="contact">Send a message</button></div>
+  </section>
+ </div>
+</main>
+<span id="halo" aria-hidden="true"></span><footer class="frame"><button class="text-button footer-about" data-info="contact">Contact</button><a class="text-button" href="https://drive.google.com/file/d/1nLM5CNgenAs_JFd1eLX_KVNa0yNa9Ezn/view" target="_blank" rel="noopener">View resume</a><button class="text-button" data-replay hidden>Replay intro</button><button class="text-button" data-top>Back to top</button><div class="social"></div></footer>
+<dialog aria-labelledby="sheet-title" id="sheet"><div class="sheet-wrap"><button class="icon close-sheet" aria-label="Close"><svg><use href="#close"/></svg></button><div id="sheet-body"></div></div></dialog>
+<dialog class="cover studio-entry" id="cover" aria-labelledby="cover-name">
+ <div class="cover-shell">
+  <div class="cover-top">
+   <div class="cover-owner"><b aria-hidden="true">SH<span>.</span></b><span id="cover-name">Shashank Hegde</span></div>
+   <div class="cover-clock"><i></i>Mangaluru, IN <time></time></div>
+   <div class="cover-tools">
+    <button type="button" class="cover-pause" aria-label="Pause motion"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+    <button type="button" class="cover-skip" data-enter>Skip intro <span aria-hidden="true">↗</span></button>
+   </div>
+  </div>
+  <div class="cover-main">
+   <div class="cover-copy">
+    <p>Full-Stack Developer &amp; AI Enthusiast</p>
+    <h2><span><b>Think<i>.</i></b></span> <span><b>Design<i>.</i></b></span> <span><b>Develop<i>.</i></b></span></h2>
+    <button type="button" class="cover-enter" data-enter autofocus>Enter portfolio <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+   </div>
+   <div class="cover-art" aria-hidden="true">
+    <canvas id="sculpture" width="680" height="680"></canvas>
+   </div>
+  </div>
+  <div class="cover-index" role="group" aria-label="Jump to a view">
+   <button data-enter="editorial"><small>01</small><strong>Editorial</strong><span>Profile</span><i>↗</i></button>
+   <button data-enter="midnight"><small>02</small><strong>Midnight</strong><span>Projects</span><i>↗</i></button>
+   <button data-enter="desk"><small>03</small><strong>Desk</strong><span>Skills</span><i>↗</i></button>
+  </div>
+ </div>
+</dialog>
+</body>
+</html>

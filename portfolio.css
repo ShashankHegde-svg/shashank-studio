@@ -1,0 +1,61 @@
+/* Project and credential details */
+.art-career{--art-bg:linear-gradient(145deg,#c2e4fb,#7cbef7)}
+.art-feedback{--art-bg:linear-gradient(145deg,#f0d8fc,#d19eff)}
+.art-hmac{--art-bg:linear-gradient(145deg,#beefee,#5bb9b9)}
+.art-task{--art-bg:linear-gradient(145deg,#e5d5ff,#b091f3)}
+.art .art-svg{fill:none;stroke:none}
+.art .piece,.art svg{pointer-events:none}
+.art .fx{display:block;position:absolute;pointer-events:none;opacity:0;transition:opacity .2s}
+:is([data-open],.folio-row):is(:hover,:focus-visible,:focus-within,[open]) .fx{opacity:1}
+.art-fleet .fx{bottom:9%;height:4%;min-height:3px;background:#8affc3;left:14%;width:72%;transform-origin:left;border-radius:20px}
+.art-task .fx{inset:24% 12%;background:repeating-linear-gradient(90deg,transparent 0 5%,#fbfaff 5% 7%);clip-path:polygon(0 47%,8% 23%,13% 47%,21% 0,30% 50%,24% 86%,20% 54%,9% 77%,0 58%,0 47%,70% 50%,78% 16%,84% 42%,89% 23%,100% 49%,96% 52%,92% 76%,83% 61%,77% 88%,70% 50%)}
+.art-relief .fx{left:4%;top:10%;width:21%;height:62%;background:#fff;clip-path:polygon(0 50%,15% 50%,30% 30%,45% 62%,60% 5%,73% 72%,87% 50%,100% 50%,100% 55%,90% 55%,70% 84%,60% 30%,47% 77%,29% 42%,18% 55%,0 55%)}
+[data-layout=grid] .art>i.fx{width:42%;left:auto;right:7%}
+[data-layout=grid] .art-relief>i.fx{right:41%;width:13%;top:47%;height:37%}
+.art-hmac>i.fx{font:700 clamp(.56rem,.78vw,.82rem)/1 monospace;color:#103a43;bottom:5%;left:6%}
+.art-hmac .fx:after{content:"e2b1"}
+:is([data-open],.folio-row):is(:hover,:focus-visible,:focus-within,[open]) .art-hmac .fx:after{animation:hash-text 1.2s steps(1) infinite}
+.art-svg :is(.scanner,.cube,.shackle,.smirk,.vote-card,.reply-card){transform-origin:center;transform-box:fill-box;transition:translate .4s var(--ease),rotate .42s var(--ease)}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .art-fleet .fx{animation:updating 1.6s infinite}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .art-fleet .piece{animation:car-move 1.6s ease-in-out infinite}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .art-task .fx{animation:mic-voice .56s infinite alternate}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .art-relief .fx{animation:heart-line .82s infinite alternate}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .scanner{animation:resume-line 1.15s ease-in-out infinite alternate}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .shackle{translate:0 -9px;rotate:-13deg}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .vote-card{translate:4px -11px;rotate:9deg}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .reply-card{translate:-6px 5px}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .cube{animation:floating-cube 1.3s infinite alternate}
+:is([data-open],.folio-row):is(:hover,:focus-within,[open]) .smirk{rotate:-15deg}
+@keyframes updating{0%{scale:0 1}90%,100%{scale:1}}
+@keyframes car-move{0%,100%{translate:-5% 0}52%{translate:8% -5%}}
+@keyframes mic-voice{0%{scale:1 .38}40%{scale:.85 1.27}100%{scale:1 .75}}
+@keyframes heart-line{0%,50%{scale:.85 .7}57%,78%{scale:1.1 1.25}91%{scale:1}}
+@keyframes resume-line{to{translate:0 88px}}
+@keyframes floating-cube{to{translate:7px -4px;rotate:32deg}}
+@keyframes hash-text{30%{content:"2b6c"}60%{content:"ad40"}90%{content:"f0e5"}}
+.external-links{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-block:1.2rem .35rem}
+.external-links a,.view-credential,.open-drive{font-weight:bold;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1.5px;line-height:1.6;transition:opacity .2s}
+:is(.external-links a,.view-credential,.open-drive):hover{opacity:.72}
+body:has(dialog[open]){overflow:hidden}
+dialog.records{border:none;background:var(--card,var(--paper));color:var(--ink);width:min(740px,93vw);max-width:93vw;max-height:87svh;padding:clamp(18px,3vw,34px);border-radius:20px;overscroll-behavior:contain;box-shadow:0 24px 90px #0003;scrollbar-width:thin}
+dialog.records::backdrop{backdrop-filter:blur(9px);background:#06091d8a}
+.records-bar,.categories,.record{display:flex;align-items:center;gap:.6rem}
+.records-bar{justify-content:space-between}
+.records h2{font-size:clamp(1.45rem,3.2vw,2.25rem);letter-spacing:-.04em;line-height:1.1;margin:0}
+.records .close-records{display:grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--ink) 9%,transparent);font-size:1.6rem;width:42px;flex:none;height:42px}
+.categories{margin:1.25rem 0;flex-wrap:wrap}
+.categories button{font-size:.96rem;border:1px solid currentColor;border-radius:32px;padding:.55em 1em}
+.categories button[aria-pressed=true],.close-records:hover{color:var(--paper);background:var(--ink)}
+.record,.records summary{font-size:1.05rem;line-height:1.3;padding:1em 4px;border-top:1px solid color-mix(in srgb,var(--ink) 24%,transparent);justify-content:space-between;transition:background .25s,padding-left .2s;cursor:pointer;letter-spacing:-.026em}
+.records summary{font-weight:bold}
+.record:hover,.records summary:hover{background:color-mix(in srgb,var(--ink) 6%,transparent);padding-left:10px}
+.record small{font-size:.94rem;text-align:right;color:var(--second,var(--muted));max-width:43%}
+dialog.certificate-document{width:min(96vw,1150px);max-width:96vw;height:94svh;max-height:94svh;overflow:hidden}
+dialog.certificate-document[open]{display:flex;flex-direction:column;align-items:stretch}
+.certificate-document iframe{width:100%;flex:1;border:0;border-radius:10px;background:#f2f2f0}
+.open-drive{align-self:start;margin:.55em 0 1em}
+@media(max-width:550px){.categories{gap:6px}.categories button{font-size:.9rem;padding:.55em .72em}.record{flex-direction:column;align-items:start;gap:.32em}.record small{text-align:left;max-width:100%}}
+form input[hidden]{display:none!important}
+form [type=submit]:disabled{opacity:.52;cursor:wait}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+.quiet-mode *,body.paused *,.quiet-mode *:after,.paused *:after{animation-play-state:paused!important}
